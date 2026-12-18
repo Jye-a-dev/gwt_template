@@ -1,0 +1,24 @@
+# Build outputs
+target/
+gwt-unitCache/
+.gwt/
+src/main/webapp/css/app.css
+src/main/java/com/example/gwtapp/config/EnvConfig.java
+
+# Node / npm
+node_modules/
+npm-debug.log*
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & OS
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db

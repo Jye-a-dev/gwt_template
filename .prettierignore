@@ -1,0 +1,5 @@
+node_modules/
+target/
+gwt-unitCache/
+.gwt/
+src/main/webapp/css/app.css

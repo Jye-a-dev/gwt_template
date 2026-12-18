@@ -1,0 +1,14 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.tabSize": 2
+  },
+  "files.exclude": {
+    "**/target": true,
+    "**/gwt-unitCache": true,
+    "**/node_modules": true
+  },
+  "java.compile.nullAnalysis.mode": "automatic"
+}
